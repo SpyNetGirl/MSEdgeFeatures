@@ -18,19 +18,29 @@ Make sure you select the ***Watch*** option at the top of this page to receive n
 
 ## [Last Run Details](#last-run-details-) <img src="https://raw.githubusercontent.com/HotCakeX/Harden-Windows-Security/main/images/Gifs/i%20just%20dont%20know.gif">
 <!-- Edge-Canary-Version:START -->
-### <a href="https://github.com/SpyNetGirl/MSEdgeFeatures"><img width="35" src="https://github.com/HotCakeX/Harden-Windows-Security/raw/main/images/WebP/Edge%20Canary.webp"></a> Latest Edge Canary version: 160.0.4426.0
-### Last processed at: 11/26/2026 07:15:11 (UTC+00:00)
+### <a href="https://github.com/SpyNetGirl/MSEdgeFeatures"><img width="35" src="https://github.com/HotCakeX/Harden-Windows-Security/raw/main/images/WebP/Edge%20Canary.webp"></a> Latest Edge Canary version: 160.0.4437.0
+### Last processed at: 12/01/2026 14:48:07 (UTC+00:00)
 <details>
-<summary>6 new features were added in the latest Edge Canary update</summary>
+<summary>16 new features were added in the latest Edge Canary update</summary>
 
 <br>
 
-* msEdgeAutofillOnTypingIgnoresAutocompleteOff
-* msEdgeIntentsBingAiMode
-* msEdgeIntentsBingAiModePageContent
-* msEdgeShoppingWaitForDatabaseLoad
-* msSearchBoxInToolbarChina
-* msSearchBoxInToolbarTrendingRotationChina
+* mSMLE1
+* msEdge3PReportBrowserUrl
+* msEdgeAllowMPMPasskeyCreationForOwnAccount
+* msEdgeAutofillComposerChromeParity
+* msEdgeCopilotPulseLoggerDiagnostic
+* msEdgeDefaultsNurFSetDBVGS
+* msEdgeIntentsMultiActionsFlyout
+* msEdgeIntentsPdf
+* msEdgeLensAiMode
+* msEdgeShoppingAbandonedCartHistory
+* msEdgeShoppingPreserveDataOnAnonRefresh
+* msEdgeToolsNavigationActionTimeoutSeconds
+* msEdgeToolsNavigationWaiterTimeoutSeconds
+* msEdgeToolsWaitMaxSeconds
+* msEdgeToolsWaitTimeoutMarginSeconds
+* msPdfWinTileSeamFix
 </details>
 <!-- Edge-Canary-Version:END -->
 
