@@ -1,0 +1,12 @@
+mSMLE1
+msEdgeNtpVNextFeedIntegrationCommercial
+msEdgeNtpVNextShowFeedLoadingAnimation
+msIEModeWindowModalDialogs
+msInlineComposeWebUI
+msPhoenixCustomThemeEnabled
+msPhoenixScrollInMargins
+msProcessPooling
+msProcessPoolingServiceLimitParam
+msUCNtpFeedSettings
+msVisualRejuvRounding
+msWalletCheckout
