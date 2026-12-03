@@ -1,0 +1,7 @@
+msEdgeAgentIdentityProfilesEmergencyDisable
+msEdgeCIConsentDialog
+msEdgeUiaTextAccessTelemetry
+msOpacityAwareBubbleShadowBounds
+msTabGroupCoachmarkFirst
+msTabGroupCoachmarkRepeat
+msUninstallPlatformExperiencesHelper

@@ -1,0 +1,8 @@
+msCopilotTrayPreserveMode
+msEnableThirdPartyDispatcher
+msRendererAppContainerPermissiveLearningModeFallback
+msSandboxRenderAcFallback
+msSandboxRenderCiFallback
+msSandboxStartupDiagnostic
+msWalletCheckoutBGAA
+msWalletCheckoutShown
