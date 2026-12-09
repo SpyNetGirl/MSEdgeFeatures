@@ -1,0 +1,11 @@
+mS2upH
+msDelayShowingWhatsNewPage
+msEdgeGlobalMediaControlsUpdatedUI
+msEdgeOptimizingWhatsNewPageTrigger
+msFeatureGroupWhatsNewPage
+msNurturingDefaultBrowserBannerDSE
+msWhatsNewPageForRewardsHVA
+msWhatsNewPageNurturingUI
+msWhatsNewPageOptimizations
+msWhatsNewPageUnloaded
+msWhatsNewRewardsHVAEligible
