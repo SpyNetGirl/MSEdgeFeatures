@@ -1,0 +1,8 @@
+msEdgeCopilotSuggestionsDelay
+msEdgeCopilotSuggestionsMinMatchCount
+msEdgeStudioNTPCopilotTips
+msFindOnPageCommercialCopilotSuggestions
+msFindOnPageCopilotSuggestions
+msOpenSearchInNewTab
+msStaleTileReplaceCISuggestionsTrigger
+msStudioNTPFallback
