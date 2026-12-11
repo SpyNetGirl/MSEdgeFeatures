@@ -1,0 +1,7 @@
+msEdgeStudioNTPFeedIntegration
+msEdgeStudioNTPPersonalizedCards
+msEdgeStudioNTPTipsSuggestions
+msEmulateArbitraryCodeGuard
+msNoisyAlertsMode
+msStudioNtpForceCookieBanner
+msSuperResolution

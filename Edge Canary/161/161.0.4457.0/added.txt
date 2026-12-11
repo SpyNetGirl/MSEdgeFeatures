@@ -1,0 +1,7 @@
+msDiscoveryPageSize
+msDiscoveryPoolSize
+msDiscoveryUpdateInterval
+msEdgeTranslationAdaptivePageBatchWidth
+msEdgeTranslationWebGpuEncoder
+msTabGroupCoachmarkEligibleTrigger
+msWebView2StartupPriorityOverridesBestEffort
