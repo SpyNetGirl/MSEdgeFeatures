@@ -1,0 +1,7 @@
+msReadingViewCoachmarkFirst
+msReadingViewCoachmarkRepeat
+msStudioNtpEnableContentMarketOverride
+msTabGroupCoachmarkFirst
+msTabGroupCoachmarkRepeat
+msTaskbarPinCoachmarkFirst
+msTaskbarPinCoachmarkRepeat
