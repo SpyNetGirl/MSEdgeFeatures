@@ -1,0 +1,6 @@
+msEdgeBrowserApiSdk1JS
+msEdgeBrowserApiSdkCowork
+msEdgeMobileContinuityResume
+msEdgeSendTabWithContext
+msEdgeToolsEdgeHiddenAgentTabStrip
+msPdfVisibleTextExtractionForTranslation
