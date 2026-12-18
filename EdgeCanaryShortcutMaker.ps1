@@ -1,7 +1,7 @@
 
-$FullVersionToUse = "162.0.4470.0"
+$FullVersionToUse = "162.0.4471.0"
 
-$Arguments = "--enable-features=msAimLocallyEligibleSearchInteraction,msAimLocallyEligibleWorkSearchInteraction,msEdgeAssistedSettingsNetworkRetry"
+$Arguments = "--enable-features=MsR8E1,msEdgeMoreMenuReconvergence,msEdgeNtpImageCategories,msEdgeTriggerUiaMiniMenuSelection,msEdgeTriggerUiaTextProtectionAnyClient,msEdgeTriggerUiaTextProtectionEligible,msEdgeUiaLazyWebAxActivation,msEdgeUiaMiniMenuTextProtection,msEdgeUiaTextProtectionSelectionTracking"
 
 $content = @"
 powershell.exe -WindowStyle hidden -Command "`$UserSID = [System.Security.Principal.WindowsIdentity]::GetCurrent().user.value;`$UserName = (Get-LocalUser | where-object -FilterScript {`$_.SID -eq `$UserSID}).name;Get-Process | where-object -FilterScript {`$_.path -eq \`"C:\Users\`$UserName\AppData\Local\Microsoft\Edge SxS\Application\msedge.exe\`"} | ForEach-Object -Process {Stop-Process -Id `$_.id -Force -ErrorAction SilentlyContinue};& \`"C:\Users\`$UserName\AppData\Local\Microsoft\Edge SxS\Application\msedge.exe\`" $Arguments"
