@@ -1,0 +1,6 @@
+msContainerizeDevToolsContainer
+msPhoenixEdgeFrameConnTabsColor
+msShowBrowserCustomizationHubEntryPointForRubyNtp
+msVisualRejuvConnectedTabs
+msVisualRejuvMica
+msVisualRejuvMicaCentralContainer
