@@ -1,0 +1,3 @@
+msOptOutReclaimDBForMicrosoftEdgeProtocol
+msOptOutReclaimDBForMicrosoftEdgeProtocolController
+msRewardsGamingHvaWebUITopSitesPinningEnabled
