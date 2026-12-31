@@ -1,0 +1,7 @@
+MSAAccount
+MSAAddressStartup
+MSrujH
+msEdgeAutofillMSAAddresses
+msEdgeAutofillMSAAddressesStartupFetch
+msFreezeBeforeDiscard
+msTrimAfterFreezePurge

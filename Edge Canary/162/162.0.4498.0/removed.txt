@@ -1,0 +1,8 @@
+msEdgeCompatHuffmanSearch
+msEdgeCompatHuffmanSearchEnabled
+msEdgeCompatWebUI2
+msEdgeMathHelper
+msFeatureGroupEdgeENPDyn
+msFeatureGroupErrorPages
+msNurturingCopilotModeCampaignOnMac
+msNurturingUndefinedFeaure
